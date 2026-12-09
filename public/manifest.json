@@ -1,0 +1,49 @@
+{
+  "name": "Mindful Path",
+  "short_name": "Mindful",
+  "description": "Your mental wellness companion — mood tracking, meditation, AI chat, and personalized growth.",
+  "theme_color": "#3d8b6a",
+  "background_color": "#f6faf8",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/hero-meditation.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/hero-meditation.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "lifestyle", "medical"],
+  "shortcuts": [
+    {
+      "name": "Log Mood",
+      "short_name": "Mood",
+      "description": "Quickly log your current mood",
+      "url": "/app?section=mood",
+      "icons": [{ "src": "/hero-meditation.jpg", "sizes": "192x192" }]
+    },
+    {
+      "name": "Gratitude",
+      "short_name": "Gratitude",
+      "description": "Write a gratitude entry",
+      "url": "/app?section=gratitude",
+      "icons": [{ "src": "/hero-meditation.jpg", "sizes": "192x192" }]
+    },
+    {
+      "name": "AI Chat",
+      "short_name": "Chat",
+      "description": "Talk to MindfulAI",
+      "url": "/app?section=chat",
+      "icons": [{ "src": "/hero-meditation.jpg", "sizes": "192x192" }]
+    }
+  ]
+}
